@@ -11,9 +11,6 @@ Some commands interact with addon internals and may stop working in future versi
 3. Replace the vars
 3. Execute the command.
 
-The bot will spawn using the model associated with that pill.
-
-
 ## Requirements
 
 - Garry's Mod
